@@ -1,33 +1,19 @@
-# HTML Portfolio
+# My HTML Portfolio
 
-My first personal portfolio website, built with plain HTML while learning web development. It introduces me as a web developer and links to a set of small practice projects, with separate About Me and Contact Me pages. It marks the start of my web development journey — my later work (full-stack apps, Python automation, and AI projects) is in my other repositories and on my GitHub profile.
+This was the first portfolio website I ever made. I built it when I was just starting to learn web development, so it is only HTML with a little bit of inline CSS. No JavaScript, no frameworks, nothing fancy.
 
-## Features
-- Home page (`index.html`) with a short introduction and links to practice projects (Movie Ranking and Birthday Invite)
-- About Me page (`about.html`) and Contact Me page (`contact.html`)
-- Standalone practice pages in the repo root, including `filmproject.html`, `birtday roject.html`, `Myfist website.html`, and `more about my project.html`
-- Inline styling only — no frameworks, build tools, or JavaScript
+The home page (`index.html`) says a few words about me and shows two small practice projects, a movie ranking page and a birthday invite page. There is also an About Me page and a Contact Me page. The other files in this repo, like `filmproject.html` and `birtday roject.html` (yes, I know, the spelling is bad), are practice pages from the same time.
 
-## Tech stack
-- HTML
-- Inline CSS (`style` attributes)
+Looking at it now, a lot of things are rough. The About page still has placeholder text, and some of the project links on the home page point to a `public/` folder that is not in this repo, so they don't open the right files. I keep it here anyway because it shows where I started. My newer projects are in my other repositories.
 
-## How it works
-The site is a set of static HTML pages. `index.html` is the entry point; it links to the About Me and Contact Me pages and shows preview images for the practice projects. Note: some of the project links in `index.html` point to a `public/` folder layout from the original course project, while the practice pages themselves are in the repository root.
+## How to see it
 
-## Setup and run
-No installation or build step is needed:
+There is nothing to install. Just clone the repo and open `index.html` in your browser:
 
-```bash
+```
 git clone https://github.com/fuad-tafese-dev/html-portfolio.git
-cd html-portfolio
 ```
 
-Then open `index.html` in a browser, or serve the folder with any static file server, for example:
+Or if you prefer, run `python -m http.server` in the folder and open the local address it gives you.
 
-```bash
-python -m http.server
-```
-
-## Author
 Fuad Tafese — github.com/fuad-tafese-dev
